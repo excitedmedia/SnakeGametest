@@ -4,7 +4,7 @@ A simple, classic Snake desktop game written in pure Python using the built-in `
 
 ## Features
 
-- Classic 20×20 grid gameplay with smooth keyboard input buffering (prevents accidental 180° self-collisions on quick turns)
+- Classic 25×35 grid gameplay with smooth keyboard input buffering (prevents accidental 180° self-collisions on quick turns)
 - Gradual speed increase as your score grows
 - Live score and session best score tracking
 - Pause/resume and instant restart overlays

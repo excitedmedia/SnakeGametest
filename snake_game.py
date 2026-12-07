@@ -10,8 +10,8 @@ from typing import Deque, Dict, List, Optional, Tuple
 Point = Tuple[int, int]
 Direction = Tuple[int, int]
 
-GRID_WIDTH = 20
-GRID_HEIGHT = 20
+GRID_WIDTH = 25
+GRID_HEIGHT = 35
 CELL_SIZE = 24
 BASE_TICK_MS = 125
 MIN_TICK_MS = 65

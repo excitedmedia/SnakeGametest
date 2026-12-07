@@ -9,10 +9,10 @@ from snake_game import DOWN, GRID_HEIGHT, GRID_WIDTH, LEFT, RIGHT, UP, SnakeGame
 class TestSnakeGame(unittest.TestCase):
     def test_default_dimensions(self) -> None:
         game = SnakeGame(rng=random.Random(42))
-        self.assertEqual(GRID_WIDTH, 20)
-        self.assertEqual(GRID_HEIGHT, 20)
-        self.assertEqual(game.width, 20)
-        self.assertEqual(game.height, 20)
+        self.assertEqual(GRID_WIDTH, 25)
+        self.assertEqual(GRID_HEIGHT, 35)
+        self.assertEqual(game.width, 25)
+        self.assertEqual(game.height, 35)
 
     def test_initial_state(self) -> None:
         game = SnakeGame(width=10, height=10, rng=random.Random(42))
